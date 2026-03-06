@@ -1,0 +1,41 @@
+# File Alignment
+
+Files that must stay in sync. When modifying one, check the others and discuss before changing.
+
+## Shared API Contract ↔ Stack Implementations
+- `shared/api-contract/` (source of truth)
+- `stack-python/` API routes
+- `stack-typescript/` API routes
+- `stack-go/` API routes
+
+When the API contract changes, all stack implementations need updating. Write an ADR if the change is significant.
+
+## Shared Data Model ↔ Stack Schemas
+- `shared/data-model/` (source of truth)
+- `stack-python/` SQLAlchemy models
+- `stack-typescript/` Prisma schema
+- `stack-go/` SQL migrations / structs
+
+## BDD Specs ↔ Stack Test Implementations
+- Shared Gherkin feature files (location TBD)
+- `stack-python/` behave/pytest-bdd step definitions
+- `stack-typescript/` cucumber.js step definitions
+- `stack-go/` godog step definitions
+
+## Project Overview Docs
+- `README.md` (public-facing overview)
+- `CONTEXT.md` (AI-facing context)
+- `docs/ARCHITECTURE.md` (technical detail)
+
+These three describe the same project at different levels of detail for different audiences. If the plan changes, all three may need updating.
+
+## Steering Files
+- `.kiro/steering/*` — primary location
+- If using other AI tools (Amazon Q, etc.), mirror to their config directories
+
+## Stack READMEs
+- `stack-python/README.md`
+- `stack-typescript/README.md`
+- `stack-go/README.md`
+
+Each should accurately reflect the current state of that stack. Update when features are added.
