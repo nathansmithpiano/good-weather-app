@@ -69,11 +69,21 @@ Tracking architectural and technology decisions with reasoning, for future refer
 
 **Reasoning:** Hybrid approach — port the first feature to test the context-switching cost, then decide whether to continue feature-by-feature or go deeper in Python. TypeScript stays parked as Priority 3 regardless.
 
-## 2026-03-06: NWS API as Sole Initial Data Source
+## 2026-03-06: NWS API as Sole Initial Data Source (SUPERSEDED)
 
-**Decision:** Start with NWS API only. CAIC, SNOTEL, and other sources deferred.
+**Decision:** ~~Start with NWS API only.~~ Superseded by data source research phase — see below.
 
 **Reasoning:** NWS is free, public, well-documented, and directly serves the core use case. Building one clean pipeline well is more valuable than integrating three sources poorly. Architecture should accommodate additional sources later.
+
+## 2026-03-06: Data Source Research Complete
+
+**Decision:** 13 data sources researched with live API testing. No primary/fallback assignments yet — more hands-on testing before drawing conclusions.
+
+**Sources documented in `docs/research/`:** Open-Meteo, NWS, meteoblue, SNOTEL/AWDB, Synoptic Data, CAIC, COtrip/CDOT, AirNow, NCEI, AWS Terrain Tiles, MADIS, plus practitioner perspectives and prior art analysis.
+
+**Key finding:** Open-Meteo is the strongest single source (free, no auth, HRRR 3km, elevation override to summit level, historical back to 1940, air quality). But multi-source comparison is essential — sources disagree by 3-4°C at summit elevation.
+
+**Peak database:** 861 Colorado peaks (73 fourteeners, 788 thirteeners) consolidated from 14ers.com into `data/colorado-peaks.json`.
 
 ## 2026-03-06: AI/RAG as Learning Module
 

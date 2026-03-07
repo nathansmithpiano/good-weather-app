@@ -61,3 +61,17 @@
 - Missing information: Ask rather than guess
 - Conflicting requirements: Flag the conflict, ask which takes priority
 - Errors: Explain briefly, ask before retrying
+
+## Wrapping Up a Work Segment
+
+Before committing at the end of a session, phase, or significant chunk of work, run through this checklist:
+
+1. **Secrets check** — scan for API keys, tokens, or credentials in any files being committed. Extract to `.env` if found.
+2. **Consistency sweep** — check files listed in `.kiro/steering/file-alignment.md` for stale references. Key things that go stale:
+   - Data source lists (README, CONTEXT.md, project.md, DECISIONS.md)
+   - "What's next" sections (SESSION-CONTINUITY.md)
+   - File counts and project structure descriptions
+   - Decisions that have been superseded
+3. **Session continuity** — update `docs/SESSION-CONTINUITY.md` with what was done and what's next
+4. **Devlog** — write or update `docs/devlog/` entry for the session
+5. **Commit and push** — don't leave work uncommitted overnight

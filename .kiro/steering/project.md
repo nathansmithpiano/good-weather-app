@@ -22,7 +22,7 @@ This is a learning-first project. Every technical choice is an opportunity to ex
 
 ## What the App Does
 
-Aggregates weather, avalanche, trail conditions, and other data from multiple sources (NWS API, CAIC, SNOTEL) to help hikers find safe weather windows, compare conditions across locations, and get smart recommendations. Includes social features, personal peak tracking, and a conversational AI interface. Colorado-focused initially, architected for extensibility.
+Aggregates weather, avalanche, trail conditions, and other data from multiple sources (Open-Meteo, NWS, CAIC, SNOTEL, and 9 others — see `docs/research/`) to help hikers find safe weather windows, compare conditions across locations, and get smart recommendations. Includes social features, personal peak tracking, and a conversational AI interface. Colorado-focused initially (861 peaks in `data/colorado-peaks.json`), architected for extensibility.
 
 ## The Three Stacks
 
@@ -71,7 +71,7 @@ Aggregates weather, avalanche, trail conditions, and other data from multiple so
 
 ## External Dependencies
 
-This app relies on external APIs (NWS, CAIC, SNOTEL) that may change without notice. Design for flexibility — don't hardcode assumptions about response formats, rate limits, or availability.
+This app relies on external APIs (Open-Meteo, NWS, CAIC, SNOTEL/AWDB, Synoptic Data, COtrip, AirNow, NCEI, meteoblue) that may change without notice. Design for flexibility — don't hardcode assumptions about response formats, rate limits, or availability. See `docs/research/` for per-source documentation.
 
 ## Continuous Improvement
 

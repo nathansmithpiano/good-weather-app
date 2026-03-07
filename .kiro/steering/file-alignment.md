@@ -27,8 +27,19 @@ When the API contract changes, all stack implementations need updating. Write an
 - `CONTEXT.md` (AI-facing context)
 - `docs/ARCHITECTURE.md` (technical detail)
 - `docs/vision.md` (long-term direction and foundation implications)
+- `docs/SESSION-CONTINUITY.md` (session handoff — update at end of each session)
 
-These four describe the same project at different levels of detail for different audiences. If the plan changes, all may need updating.
+These five describe the same project at different levels of detail for different audiences. If the plan changes, all may need updating.
+
+## Data Sources ↔ Research Docs
+- `docs/research/` — 13 per-source reference docs (source of truth for API details)
+- `.env` — API keys (gitignored, referenced from research docs)
+- `data/colorado-peaks.json` — 861 peaks from 14ers.com (source of truth for peak data)
+- README.md Data Sources section (summary)
+- CONTEXT.md Data Sources section (summary)
+- `.kiro/steering/project.md` External Dependencies section (summary)
+
+When adding or removing a data source, update the research doc and all three summaries.
 
 ## Vision ↔ Foundation Decisions
 - `docs/vision.md` Foundation Implications section (source of truth for "keep the door open" constraints)

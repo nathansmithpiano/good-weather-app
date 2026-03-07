@@ -18,7 +18,9 @@ Point the new session at these files for context:
 3. `docs/ARCHITECTURE.md` — current technical plan
 4. `docs/vision.md` — long-term direction and foundation implications
 5. `docs/devlog/` — latest entry for where we left off
-6. This file — for session workflow notes
+6. `docs/research/` — 13 data source reference docs with live API test results
+7. `data/colorado-peaks.json` — 861 peaks with coordinates, elevation, range
+8. This file — for session workflow notes
 
 The steering files should give Kiro enough context to continue without re-explaining the project. If something feels off, check the devlog for recent decisions.
 
@@ -35,12 +37,12 @@ The steering files should give Kiro enough context to continue without re-explai
 - Ruby on Rails learning project, sheet music reader app
 - Decided to keep separate from Summit Intelligence — two distinct projects with different purposes
 
-## Last Session: 2026-03-06
+## Last Session: 2026-03-06 (Session 3, evening)
 
-**What was done:** Directional discussion and vision work. Stack confirmation (3 stacks, Rails considered and deferred), career target (Senior/Staff IC, Google aspirational), foundation-first philosophy, hybrid build approach (Python then Go port per feature), React always in the conversation, NWS API as sole initial data source, AI/RAG reframed as first-class learning goal. Researched Anthropic/Google AI trends (MCP, MCP Apps, agentic workflows). Created vision doc with training-aware planning, adaptive personalization, rich visualization, offline capability, and foundation implications. Created AI experiments backlog. No code written.
+**What was done:** Completed data source research phase. 13 sources documented in `docs/research/` with live API test results. This session: AirNow API (tested, compared to Open-Meteo AQ), NCEI API (tested, climate normals), evaluated WRCC and NOHRSC (no APIs, dismissed). Extracted all API keys from docs to `.env`. Added auth/rate-limit callouts to top of all research docs. Consolidated 861 Colorado peaks from 14ers.com GPX+CSV into `data/colorado-peaks.json`. Updated README, CONTEXT.md, DECISIONS.md to reflect completed research.
 
 **What's next:**
-- Directory scaffolding (stack folders, shared folder)
-- NWS API research (before writing code)
+- More hands-on API testing before deciding primary/fallback source assignments
 - Start building Phase 1 of the Python stack
 - Docker Compose setup
+- Directory scaffolding (stack folders, shared folder)

@@ -27,7 +27,7 @@ stack-go/               ← Priority 2 (stretch)
 
 Foundation-first, iterative. Phases are spirals, not linear checkpoints. The hybrid build approach: build a feature in Python, port to Go, compare, then assess whether to continue feature-by-feature or go deeper in one stack. TypeScript stays parked as Priority 3.
 
-NWS API is the sole initial data source. Additional sources (CAIC, SNOTEL) are deferred and flexible. AI/RAG is a first-class learning goal explored through the app as a sandbox, not a product dependency.
+13 data sources researched with live API tests (see `docs/research/`). Primary/fallback assignments deferred until more hands-on testing. AI/RAG is a first-class learning goal explored through the app as a sandbox, not a product dependency.
 
 ## Where to Find Things
 
@@ -73,10 +73,15 @@ NWS API is the sole initial data source. Additional sources (CAIC, SNOTEL) are d
 
 ## Data Sources
 
-The app starts with NWS API only. Additional sources are deferred:
-- **NWS API** (api.weather.gov) — point forecasts, hourly weather, thunderstorm probability
-- **CAIC** (avalanche.state.co.us) — Colorado avalanche forecasts by zone (deferred)
-- **SNOTEL** — snowpack, temperature, precipitation at mountain stations (deferred)
-- Additional sources TBD
+Extensively researched — 13 reference docs in `docs/research/` with live API test results. API keys in `.env` (gitignored). Primary/fallback source assignments deferred until more hands-on testing.
 
-These APIs change without notice. Design for flexibility — use a source/provider abstraction, not NWS-specific fields.
+**Weather & Forecasts:** Open-Meteo (HRRR 3km, elevation override, historical), NWS API (alerts, zone forecasts), meteoblue (multi-model, 5K calls/yr)
+**Snowpack:** SNOTEL/AWDB (station observations), Synoptic Data (aggregated networks incl. wind)
+**Avalanche:** CAIC (undocumented API, Colorado zones)
+**Road Conditions:** COtrip/CDOT (RWIS stations, closures)
+**Air Quality:** Open-Meteo AQ (primary, CAMS model), AirNow (ground monitors, Action Day alerts)
+**Climate Normals:** NCEI (official 30-year normals 1991-2020)
+**Terrain:** AWS Terrain Tiles (DEM for slope/aspect)
+**Peak Database:** `data/colorado-peaks.json` — 861 peaks from 14ers.com
+
+These APIs change without notice. Design for flexibility — use a source/provider abstraction, not source-specific fields.

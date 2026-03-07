@@ -42,9 +42,12 @@ Starting Colorado-focused (13ers, 14ers, alpine hiking), architected for extensi
 ```
 good-weather-app/
 ├── README.md
+├── data/
+│   └── colorado-peaks.json       # 861 peaks with coordinates, elevation, range
 ├── docs/
 │   ├── ARCHITECTURE.md           # Technical plan and stack details
 │   ├── DECISIONS.md              # Quick-reference decision log
+│   ├── research/                 # Data source reference docs (13 files)
 │   ├── adr/                      # Architecture Decision Records (detailed, teach-oriented)
 │   ├── devlog/                   # Development narrative (written by Kiro)
 │   └── comparisons/             # Deep-dive stack comparisons per feature
@@ -59,10 +62,34 @@ good-weather-app/
 
 ## Data Sources
 
-- [NWS API](https://www.weather.gov/documentation/services-web-api) — point forecasts, hourly weather, thunderstorm probability
-- [CAIC](https://avalanche.state.co.us/) — Colorado avalanche forecasts by zone
-- [SNOTEL](https://www.nrcs.usda.gov/wps/portal/wcc/home/snowClimateMonitoring/snowpack/) — snowpack, temperature, precipitation at mountain stations
-- Additional sources TBD (trail conditions, GPS/GPX data, peak databases)
+Extensively researched — 13 reference docs in `docs/research/` with live API test results. API keys in `.env` (gitignored).
+
+**Weather & Forecasts:**
+- [Open-Meteo](https://open-meteo.com/) — primary forecast source. HRRR 3km, elevation override, historical (ERA5 back to 1940), air quality, no auth
+- [NWS API](https://api.weather.gov) — point forecasts, zone forecasts, alerts. No auth
+- [meteoblue](https://www.meteoblue.com/) — commercial multi-model forecasts, 5,000 calls/year free tier
+
+**Snowpack & Mountain Observations:**
+- [SNOTEL/AWDB](https://wcc.sc.egov.usda.gov/awdbRestApi) — snowpack depth, SWE, temperature at mountain stations. No auth
+- [Synoptic Data](https://synopticdata.com/) — 170K+ stations, aggregates SNOTEL + wind + other networks. Token required
+
+**Avalanche:**
+- [CAIC](https://avalanche.state.co.us/) — Colorado avalanche forecasts by zone. Undocumented API, no auth
+
+**Road Conditions:**
+- [COtrip/CDOT](https://www.cotrip.org/) — RWIS stations, road surface conditions, closures. API key required
+
+**Air Quality:**
+- [AirNow](https://docs.airnowapi.org/) — EPA ground monitor AQI, Action Day alerts. API key required
+
+**Climate Normals:**
+- [NCEI](https://www.ncei.noaa.gov/) — official 30-year normals (1991-2020). No auth
+
+**Terrain:**
+- [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) — DEM for slope/aspect analysis. No auth
+
+**Peak Database:**
+- `data/colorado-peaks.json` — 861 peaks (73 fourteeners, 788 thirteeners) from 14ers.com with coordinates, elevation, range
 
 ## Getting Started
 
