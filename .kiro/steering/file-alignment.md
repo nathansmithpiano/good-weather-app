@@ -26,8 +26,22 @@ When the API contract changes, all stack implementations need updating. Write an
 - `README.md` (public-facing overview)
 - `CONTEXT.md` (AI-facing context)
 - `docs/ARCHITECTURE.md` (technical detail)
+- `docs/vision.md` (long-term direction and foundation implications)
 
-These three describe the same project at different levels of detail for different audiences. If the plan changes, all three may need updating.
+These four describe the same project at different levels of detail for different audiences. If the plan changes, all may need updating.
+
+## Vision ↔ Foundation Decisions
+- `docs/vision.md` Foundation Implications section (source of truth for "keep the door open" constraints)
+- Data model design in all stacks
+- API design in all stacks
+
+When designing data models or APIs, check the vision's foundation implications.
+
+## Learning and Experimentation Docs
+- `docs/learning-goals.md` (skills to develop, progress tracking)
+- `docs/ai-experiments-backlog.md` (AI concepts to explore)
+
+These two overlap in the AI/stretch area. When adding AI experiment ideas, check if they should also appear as learning goals.
 
 ## Steering Files
 - `.kiro/steering/*` — primary location

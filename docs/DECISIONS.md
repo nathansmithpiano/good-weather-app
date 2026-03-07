@@ -44,3 +44,39 @@ Tracking architectural and technology decisions with reasoning, for future refer
 **Decision:** OpenTelemetry → Grafana + Prometheus + Jaeger (not Datadog)
 
 **Reasoning:** Datadog is expensive. The open-source stack is free, teaches the same concepts, and OpenTelemetry is vendor-neutral — the instrumentation code works with any backend. Nearly every target JD mentions observability.
+
+## 2026-03-06: Keep 3 Stacks (Ruby/Rails Considered)
+
+**Decision:** Keep the current 3-stack plan. Do not replace Stack 2 with Ruby/Rails.
+
+**Context:** One target company uses Ruby/Rails. Considered swapping Stack 2 (TypeScript/Next.js) for Rails.
+
+**Reasoning:** TypeScript covers a broader job market. Stack 2 is Priority 3, so it can be swapped later if the Rails opportunity becomes urgent. The current plan preserves optionality. Java retained as a conversational reference point for learning, not a built stack.
+
+## 2026-03-06: Career Target
+
+**Decision:** Optimize for Senior/Staff IC who can also lead. Google as aspirational target.
+
+**Context:** Three candidate roles — Staff SWE, Platform Engineer, Engineering Manager. Platform Engineer deprioritized. IC vs. people leader tracks converge through Senior/L5, so no need to choose yet.
+
+**Reasoning:** Primary lens is deep technical work with documented reasoning (IC portfolio). Teaching artifacts (devlog, ADRs, comparisons) naturally demonstrate leadership potential as a secondary benefit. Google cares about fundamentals and system thinking over specific frameworks.
+
+## 2026-03-06: Hybrid Build Approach
+
+**Decision:** Build first feature in Python, immediately port to Go, then assess before continuing.
+
+**Context:** Discussed feature-level repetition (port each feature across stacks immediately) vs. stack-level depth (go deep in one stack first). Developer learns best through repetition with variation.
+
+**Reasoning:** Hybrid approach — port the first feature to test the context-switching cost, then decide whether to continue feature-by-feature or go deeper in Python. TypeScript stays parked as Priority 3 regardless.
+
+## 2026-03-06: NWS API as Sole Initial Data Source
+
+**Decision:** Start with NWS API only. CAIC, SNOTEL, and other sources deferred.
+
+**Reasoning:** NWS is free, public, well-documented, and directly serves the core use case. Building one clean pipeline well is more valuable than integrating three sources poorly. Architecture should accommodate additional sources later.
+
+## 2026-03-06: AI/RAG as Learning Module
+
+**Decision:** AI/RAG is a first-class learning goal, explored through the weather app as a concrete sandbox.
+
+**Reasoning:** The goal is to understand RAG, embeddings, agentic workflows, tool use, and MCP through hands-on experimentation. How tightly AI integrates with the core app is an open question — the architecture should support both standalone weather features and AI-powered features without forcing a decision now. pgvector in the database from the start so infrastructure is ready when curiosity strikes.

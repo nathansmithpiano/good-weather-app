@@ -16,8 +16,9 @@ Point the new session at these files for context:
 1. `CONTEXT.md` — AI-facing project overview
 2. `.kiro/steering/` — all steering files (Kiro should auto-read these)
 3. `docs/ARCHITECTURE.md` — current technical plan
-4. `docs/devlog/` — latest entry for where we left off
-5. This file — for session workflow notes
+4. `docs/vision.md` — long-term direction and foundation implications
+5. `docs/devlog/` — latest entry for where we left off
+6. This file — for session workflow notes
 
 The steering files should give Kiro enough context to continue without re-explaining the project. If something feels off, check the devlog for recent decisions.
 
@@ -34,13 +35,12 @@ The steering files should give Kiro enough context to continue without re-explai
 - Ruby on Rails learning project, sheet music reader app
 - Decided to keep separate from Summit Intelligence — two distinct projects with different purposes
 
-## Last Session: 2026-03-05
+## Last Session: 2026-03-06
 
-**What was done:** Full project planning — app concept, stack selection, architecture, steering files, learning goals, documentation framework. No code written.
+**What was done:** Directional discussion and vision work. Stack confirmation (3 stacks, Rails considered and deferred), career target (Senior/Staff IC, Google aspirational), foundation-first philosophy, hybrid build approach (Python then Go port per feature), React always in the conversation, NWS API as sole initial data source, AI/RAG reframed as first-class learning goal. Researched Anthropic/Google AI trends (MCP, MCP Apps, agentic workflows). Created vision doc with training-aware planning, adaptive personalization, rich visualization, offline capability, and foundation implications. Created AI experiments backlog. No code written.
 
 **What's next:**
 - Directory scaffolding (stack folders, shared folder)
-- `.gitignore`
-- Research docs on NWS API, CAIC, SNOTEL
-- First ADRs
-- Start designing the data pipeline
+- NWS API research (before writing code)
+- Start building Phase 1 of the Python stack
+- Docker Compose setup

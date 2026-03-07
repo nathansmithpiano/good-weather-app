@@ -8,6 +8,8 @@ A shared AI/RAG service and API contract ensure the stacks are comparable while 
 
 The primary goal is learning and growth. The app is the vehicle, the stacks are the curriculum, and the comparisons are the deliverable. Depth matters more than completion — deeply understanding one stack is more valuable than superficially finishing all three.
 
+The app aggregates weather and conditions data to help Colorado hikers find safe weather windows, compare conditions across peaks, and get smart recommendations. The long-term vision extends to training-aware adventure planning, adaptive personalization, AI-native interfaces, rich visualization, and offline capability — see `docs/vision.md` for the full picture and foundation implications that inform early design decisions.
+
 ## Tech Stacks
 
 ### Stack 1: Python (Flagship — Priority 1) → GCP
@@ -163,11 +165,14 @@ Built deliberately into each stack, not reactively:
 | Doc | Purpose | Owner | Update Pattern |
 |-----|---------|-------|---------------|
 | `README.md` | First impression, navigation | Kiro | Major milestones only |
+| `docs/vision.md` | Long-term direction, foundation implications | Kiro | When vision evolves |
 | `docs/ARCHITECTURE.md` | Source of truth for current plan | Kiro | When plan changes |
 | `docs/DECISIONS.md` | Quick-reference decision log | Kiro | Append-only |
 | `docs/adr/` | Detailed ADRs that teach the reader | Kiro | Write once, never update (immutable) |
 | `docs/devlog/` | Narrative development story | Kiro (reviewed by Nathan) | One entry per session |
 | `docs/comparisons/` | Deep-dive stack comparisons per feature | Kiro (reviewed by Nathan) | After feature built in 2+ stacks |
+| `docs/learning-goals.md` | Skills to develop, progress tracking | Kiro | As skills are gained |
+| `docs/ai-experiments-backlog.md` | AI concepts to explore | Kiro | As ideas emerge |
 | Stack READMEs | How to run, what's in it, architectural decisions | Kiro | As features are added |
 
 Principles: information lives in one place. No duplication — docs link to each other. Most docs are append-only so they can't go stale.

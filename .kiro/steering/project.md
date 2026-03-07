@@ -78,3 +78,13 @@ This app relies on external APIs (NWS, CAIC, SNOTEL) that may change without not
 - Flag gaps, stale info, or contradictions in steering files and docs
 - When a decision changes, write a new ADR rather than silently updating old docs
 - Periodically restate goals and check alignment in long sessions
+
+## Career Target
+
+Optimizing for: **Senior/Staff IC who can also lead.**
+
+- Primary: deep technical work, system design, documented tradeoffs (IC portfolio)
+- Secondary: teaching/communication artifacts demonstrate leadership potential
+- Google as aspirational target — fundamentals and system thinking matter more than specific frameworks
+- Platform Engineer deprioritized — Stack 3's deployment layer is nice-to-have
+- IC vs. people leader decision deferred — tracks converge through Senior/L5

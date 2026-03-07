@@ -13,13 +13,16 @@ Each stack uses different tools intentionally: different ORMs on the same databa
 An outdoor adventure intelligence platform that aggregates weather, avalanche, trail conditions, and other data from multiple sources to help hikers and outdoor enthusiasts find safe weather windows, compare conditions across locations, and get smart recommendations on where and when to go.
 
 - **Multi-location weather comparison** — see conditions across multiple peaks/trailheads side by side
-- **Multi-source data aggregation** — NWS, CAIC, SNOTEL, and more, unified into a single view
 - **Time-window optimization** — find the best weather window this week, not just current conditions
 - **Risk-aware recommendations** — "go here, not there" or "go Tuesday, not Wednesday" with reasoning
+- **Training-aware planning** — bridge weather data with training apps (Strava, Garmin) to optimize outdoor efforts around weather windows
+- **Adaptive personalization** — adapts to each user's flexibility, lifestyle, and interaction style over time
+- **AI-native interface** — conversational interaction, agentic workflows, MCP integration
+- **Rich visualization** — interactive maps, 3D terrain, GPX route overlays, weather timelines
 - **Social features** — peak logging, trip reports, photos, community conditions reports
-- **Multi-channel access** — web app, mobile, SMS/conversational AI
+- **Offline capability** — pre-trip briefings and cached data for areas without cell service
 
-Starting Colorado-focused (13ers, 14ers, alpine hiking), architected for extensibility to other regions, activities (climbing, skiing, water sports), and data sources.
+Starting Colorado-focused (13ers, 14ers, alpine hiking), architected for extensibility to other regions, activities (climbing, skiing, trail running), and data sources. See [Vision](docs/vision.md) for the full long-term picture.
 
 ## The Three Stacks
 
@@ -71,11 +74,14 @@ Each stack has its own README with setup instructions. Start with Stack 1 (Pytho
 
 ## Documentation
 
+- [Vision & Long-Term Direction](docs/vision.md)
 - [Architecture & Technical Plan](docs/ARCHITECTURE.md)
 - [Decision Log](docs/DECISIONS.md)
 - [Architecture Decision Records](docs/adr/)
 - [Development Log](docs/devlog/)
 - [Stack Comparisons](docs/comparisons/)
+- [Learning Goals](docs/learning-goals.md)
+- [AI Experiments Backlog](docs/ai-experiments-backlog.md)
 
 ## Status
 

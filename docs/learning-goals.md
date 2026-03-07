@@ -40,6 +40,10 @@ Skills and technologies to develop through this project. Grouped by when they'll
 | Property-based testing | Data pipeline | Hypothesis (Python), rapid (Go), fast-check (TS) |
 | Contract testing | Cross-stack API | Pact — verify all stacks implement the same contract |
 | SMS / Twilio | Conversational interface | Stateful conversations, intent recognition, graceful degradation |
+| MCP Apps | AI experiments | Interactive UIs rendered inside AI conversations |
+| Agentic workflows | AI experiments | Multi-step task planning, tool orchestration, state management |
+| Tool use / function calling | AI experiments | Schema definition, execution loops, error handling patterns |
+| AI evaluation and testing | AI experiments | Testing agent outputs, building evaluation frameworks |
 
 ## Progress Tracking
 
