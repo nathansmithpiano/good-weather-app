@@ -1,5 +1,7 @@
 # MADIS Research
 
+> 🔓 **Auth:** LDM subscription or HTTPS access with NOAA approval. Not a simple REST API.
+
 Research date: 2026-03-06
 Sources: madis-data.ncep.noaa.gov, madis.ncep.noaa.gov, local MADIS API v4.7 package (~/Downloads/madis-4.7)
 

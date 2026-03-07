@@ -1,5 +1,7 @@
 # COtrip / CDOT Traveler Information Data Feeds — API Reference
 
+> 🔑 **Auth:** API key via query param `apiKey=`. See `.env` → `COTRIP_API_KEY`
+
 ## Overview
 
 COtrip is the Colorado Department of Transportation's (CDOT) traveler information platform. It provides a REST API with near real-time data about road conditions, weather stations, work zones, incidents, travel times, message signs, and snow plow locations across all CDOT-managed roadways in Colorado.

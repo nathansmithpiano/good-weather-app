@@ -1,5 +1,8 @@
 # AirNow API Reference
 
+> ⚠️ **Usage limit:** 500 requests/hour per API key. Resets on the hour.
+> 🔑 **Auth:** API key via query param `API_KEY=`. See `.env` → `AIRNOW_API_KEY`
+
 ## Source Overview
 
 - **Provider:** U.S. EPA via AirNow program (airnow.gov)

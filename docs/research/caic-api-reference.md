@@ -1,5 +1,7 @@
 # CAIC (Colorado Avalanche Information Center) API Reference
 
+> 🔓 **Auth:** None. Undocumented API — no official docs, no key, no rate limits published. Be polite.
+
 Research date: 2026-03-06
 Source: Reverse-engineered from caic-python (github.com/gormaniac/caic-python) + live API testing
 Status: Undocumented API — no official docs exist. Endpoints discovered by observing website traffic.

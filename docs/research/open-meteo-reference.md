@@ -1,5 +1,7 @@
 # Open-Meteo API Reference
 
+> ⚠️ **Usage limit:** 10,000 calls/day. Free tier is permanent (not a trial), no auth required.
+
 **Source:** https://open-meteo.com/en/docs
 **Reviewed:** 2026-03-06
 **Auth:** None required (free tier)

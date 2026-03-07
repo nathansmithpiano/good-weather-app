@@ -1,5 +1,8 @@
 # meteoblue API Reference
 
+> ⚠️ **Usage limit:** 5,000 API calls/year on free tier. Budget carefully during testing.
+> 🔑 **Auth:** API key via URL param `&apikey=`. See `.env` → `METEOBLUE_API_KEY`
+
 Research date: 2026-03-06
 Sources: content.meteoblue.com (product pages), docs.meteoblue.com (technical docs)
 

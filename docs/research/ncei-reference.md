@@ -1,5 +1,7 @@
 # NCEI (National Centers for Environmental Information) API Reference
 
+> 🔓 **Auth:** None. No API key, no rate limits documented.
+
 ## Source Overview
 
 - **Provider:** NOAA National Centers for Environmental Information

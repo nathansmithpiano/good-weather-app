@@ -1,5 +1,7 @@
 # Synoptic Data (formerly MesoWest) API Reference
 
+> 🔑 **Auth:** Token via query param `token=`. See `.env` → `SYNOPTIC_TOKEN`. Non-commercial use only.
+
 Research date: 2026-03-06
 Source: synopticdata.com, docs.synopticdata.com, live API testing
 Account: Open Access tier, token active

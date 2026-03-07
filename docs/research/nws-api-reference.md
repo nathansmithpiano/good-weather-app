@@ -1,5 +1,7 @@
 # NWS API Research
 
+> 🔓 **Auth:** None (no key). Requires `User-Agent` header with app name + contact email.
+
 Research date: 2026-03-06
 Sources: OpenAPI spec (v3.6.0), NWS documentation site, weather-gov/api GitHub repo
 
